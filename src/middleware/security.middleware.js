@@ -16,7 +16,6 @@ const securityMiddleware = async (req, res, next) => {
     const userAgent = req.get('User-Agent') || '';
     const ip = req.ip;
 
-    // ✅ Skip Arcjet checks in development or for Postman
     if (isDev || userAgent.includes('PostmanRuntime')) {
       return next();
     }
