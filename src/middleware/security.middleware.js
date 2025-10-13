@@ -78,9 +78,11 @@ const securityMiddleware = async (req, res, next) => {
 
     // ✅ Proceed if allowed
     next();
-
   } catch (e) {
-    logger.error('Arcjet middleware error', { error: e.message, stack: e.stack });
+    logger.error('Arcjet middleware error', {
+      error: e.message,
+      stack: e.stack,
+    });
     res.status(500).json({
       error: 'Internal server error',
       message: 'Something went wrong with security middleware',

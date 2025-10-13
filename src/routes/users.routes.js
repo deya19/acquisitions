@@ -1,7 +1,12 @@
 import express from 'express';
 
 import { authenticateToken, requireRole } from '#middleware/auth.middleware.js';
-import { deleteUserById, fetchAllUsers, fetchUserById, updateUserById } from '#src/controllers/users.controller.js';
+import {
+  deleteUserById,
+  fetchAllUsers,
+  fetchUserById,
+  updateUserById,
+} from '#src/controllers/users.controller.js';
 
 const router = express.Router();
 
