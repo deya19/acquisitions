@@ -33,7 +33,7 @@ export default [
     },
   },
   {
-    files: ['tests/**/*.js'],
+    files: ['**/*.test.js', '**/__tests__/**/*.js'],
     languageOptions: {
       globals: {
         describe: 'readonly',
